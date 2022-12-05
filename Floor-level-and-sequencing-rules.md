@@ -65,29 +65,22 @@ _Example: in Case study 1, some walls have the lower and upper ends at the eleva
 
 
 
-% ///////////////////////////////////////////////////////////////////////
-% ///////////////////////////////////////////////////////////////////////
-% ///////////////////////////////////////////////////////////////////////
-\section{How to customise sequencing rules}
+# How to customise sequencing rules
 
 Similar to the floor level identification, no one single set of rules is enough to properly sequence all the components. Two sets of sequencing rules can be specified: one for components within one floor level, and one for special case on the whole building.
 
-% ///////////////////////////////////////////////////////////////////////
-\subsubsection*{General rules}
+### General rules
 
 
 The general sequencing rules are specified, by selecting component classes in desirable sequence from the dropdown lists in Figure \ref{fig: UI-seqRule/seq-withinFloorLevel}. For the structural system, the user should also tell the tool if a class is an "essential" structural class (more explanation in Chapter \ref{section: Activity sequencing rules} on activity sequencing rules).
 
-\leftskip=1cm \rightskip=1cm
 
-{\color{gray}
-\textit{Example: the sequencing rules for the structural system in Case study 1 is shown in Figure \ref{fig: UI-seqRule/seq-withinFloorLevel}. It tells the tool:
-\begin{itemize}
-    \item Within the same floor level and zone, the sequence should be: column -> beam -> slab -> wall;
-    \item Within the same vertical zone, all columns, beams, and slabs in floor $n$ should be finished, before components in floor $(n+1)$ can start;
-    \item Within the same vertical zone, walls in floor $n$ do not need to be finished, before components in floor $(n+1)$ can start.
-\end{itemize}
-}}
+_Example: the sequencing rules for the structural system in Case study 1 is shown in Figure \ref{fig: UI-seqRule/seq-withinFloorLevel}. It tells the tool:_
+
+_* Within the same floor level and zone, the sequence should be: column -> beam -> slab -> wall;_
+_* Within the same vertical zone, all columns, beams, and slabs in floor $n$ should be finished, before components in floor $(n+1)$ can start;_
+_* Within the same vertical zone, walls in floor $n$ do not need to be finished, before components in floor $(n+1)$ can start._
+
 
 
 
