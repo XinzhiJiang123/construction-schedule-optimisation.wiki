@@ -28,12 +28,14 @@ Elevations of all floor levels are input in in a list, starting with the ground 
 
 All units in this section are millimetre. 
 
+![ElevationData](https://user-images.githubusercontent.com/68220328/205639247-22bce9bf-2600-4899-b0f1-a7ce75952c78.PNG)
 
 
 
 ## Step 2: Rules to judge the floor level of components
 
 Most components do not just fall within two adjacent floor elevations specified, e.g. while floor 1 is between the elevation of 4100 and 8100 mm from Figure \ref{fig: UI-data/ElevationData}, a column may have a lower end at 4000 mm, yet it may still be a floor-1 column.
+
 
 ### General rules
 
@@ -42,6 +44,7 @@ This is generally dealt with by a set of rules (Figure \ref{fig: UI-data/FloorLe
 * The illustrations on the left shows nine scenarios where components can be located in relation to $\Delta H$ and $H_n$;
 * The button groups on the right is where the user tells the software tool which floor a component should be assigned to, for all nine scenarios.
 
+![FloorLevelOfStructuralCompo](https://user-images.githubusercontent.com/68220328/205639581-611ae246-6a45-4428-8d08-da19c038a9aa.PNG)
 
 
 _Example: in Case study 1, when $n=1$, $H_1$ = 4100 mm, $H_2$ = 8100 mm, $\Delta H$ = 300 mm. A column has its lower and upper end at 3240 and 7760 mm, which falls under scenario 3 in Figure \ref{fig: UI-data/FloorLevelOfStructuralCompo}. According to button group 3, this column is categorised into floor $(n+1)$, that is, the second floor._
@@ -73,6 +76,8 @@ Similar to the floor level identification, no one single set of rules is enough 
 
 
 The general sequencing rules are specified, by selecting component classes in desirable sequence from the dropdown lists in Figure \ref{fig: UI-seqRule/seq-withinFloorLevel}. For the structural system, the user should also tell the tool if a class is an "essential" structural class (more explanation in Chapter \ref{section: Activity sequencing rules} on activity sequencing rules).
+
+![seq-withinFloorLevel](https://user-images.githubusercontent.com/68220328/205639453-c63f9817-c491-424c-995a-de9043b4d8ee.PNG)
 
 
 _Example: the sequencing rules for the structural system in Case study 1 is shown in Figure \ref{fig: UI-seqRule/seq-withinFloorLevel}. It tells the tool:_
