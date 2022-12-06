@@ -10,32 +10,35 @@ Instead, to test the Excel add-in in your own computer, you need to:
 * create a Excel VSTO Add-in project of your own
 * copy and paste my codes into proper places inside your project
 
-That sounds like a lot of work, and it IS. Until I have time and figure out how to deploy/publish the add-in, the way how this part of code is shared now is perhaps one of the most inefficient ways in the world. **BUT**, you don't need to go through all that. In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided.
+That sounds like a lot of work, and it IS. Until I have time and figure out how to deploy/publish the add-in, the way how this part of code is shared now is perhaps one of the most inefficient ways in the world.
 
-### What you'll need
+**BUT**, you don't need to go through all that. In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided. That leaves two options:
 
-Also, the following packages are required:
+1. Use the sample Excel sheet, and continue with the rest of the steps (in this case, jump to the next section "_Install the MATLAB executable programme_")
 
-* Xbim.Essentials, version 5.1.297
-* Xbim.Geometry, version 5.1.328
+2. Go through all the works below. Suggest to do it only if: (1) you really want to have a close look at the codes and to modify the codes, AND (2) you are confident that you have the skills to make it work, AND (3) you are confident that I have the skills to explain it clearly and that I have done so.
 
-You can refer to this [link](https://docs.xbim.net/) to install them from Package Manager within Visual Studio.
+> ### What you'll need
 
-_(Note: the packages mentioned above are not the latest ones, but they work. From experience, the latest ones don't always.)_
+> Visual Studio of course, and the following packages:
 
-### After the environment is ready
+> * Xbim.Essentials, version 5.1.297
+> * Xbim.Geometry, version 5.1.328
 
-For directory reason, my project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, VS offers nice and easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), or the recommended content at the end of that page.
+> You can refer to this [link](https://docs.xbim.net/) to install them from Package Manager within Visual Studio.
 
-Then you can start copying-and-pasting the codes into your own project.
+> _(Note: the packages mentioned above are not the latest ones, but they work. From experience, the latest ones don't always.)_
+
+> ### After the environment is ready
+
+> For directory reason, my project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, VS offers nice and easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), or the recommended content at the end of that page.
+
+> Then you can start copying-and-pasting the codes into your own project.
+
+> Before you run the programme, remember to change the directory to the correct local ones.
 
 
-
-
-Before you run the programme, remember to change the directory to the correct local ones.
-
-
-# Installation of the MATLAB executable programme
+# Install the MATLAB executable programme
 
 **Good news**: you don't need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
 [Create Standalone Application from MATLAB](https://nl.mathworks.com/help/compiler/create-and-install-a-standalone-application-from-matlab-code.html). 
