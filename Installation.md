@@ -25,9 +25,9 @@ Good news: you don't need to have a MATLAB account or subscription to use the MA
 
 Better news: double-click the .exe file, and you are all set!
 
-(Note 1: you may need to click "trust" the source in a window prompt. If you do, of course.)
+_(Note 1: you may need to click "trust" the source in a window prompt. If you do, of course.)_
 
-(Note 2: for non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html)).
+_(Note 2: for non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html))._
 
 
 
@@ -41,3 +41,6 @@ This one might be the easiest of all three:
 **Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** in ribbon).
 
 **Step 3**: Click Run...!
+
+
+For questions or issues met during the installation, please open an issue.
