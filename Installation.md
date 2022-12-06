@@ -10,7 +10,7 @@ Instead, to test the Excel add-in in your own computer, you need to:
 * create a Excel VSTO Add-in project of your own
 * copy and paste my codes into proper places inside your project
 
-You don't need to go through all that. In fact you are very welcome to not 
+That sounds like a lot of work, and it IS. Until I have time and figure out how to deploy/publish the add-in, the way how this part of code is shared now is perhaps one of the most inefficient ways in the world. **BUT**, you don't need to go through all that. In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided.
 
 ### What you'll need
 
@@ -21,11 +21,11 @@ Also, the following packages are required:
 
 You can refer to this [link](https://docs.xbim.net/) to install them from Package Manager within Visual Studio.
 
-_(Note: the packages mentioned above are not the latest ones... but they work. From experience, the latest ones do not always work.)_
+_(Note: the packages mentioned above are not the latest ones, but they work. From experience, the latest ones don't always.)_
 
 ### After the environment is ready
 
-For directory reason, you'll need to create a project of your own. VS offers nice and clear tutorials for creating your own Excel add-in.
+For directory reason, my project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, VS offers nice and easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), or the recommended content at the end of that page.
 
 Then you can start copying-and-pasting the codes into your own project.
 
