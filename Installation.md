@@ -33,21 +33,23 @@ That sounds like a lot of work, and it IS. Until I have time and figure out how 
 
 > ### After the environment is ready
 
-> For directory reason, my project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, VS offers nice and easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), or the recommended content at the end of that page.
+> For directory reason, my project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, Microsoft offers pretty easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), or the recommended content at the end of that page.
 
-> Then you can start copying-and-pasting the codes into your own project.
+> Then you can start copying-and-pasting the codes into your own project, part by part.
 
 > Before you run the programme, remember to change the directory to the correct local ones.
 
 
 # Install the MATLAB executable programme
 
-**Good news**: you DO NOT need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
+**Good news**:
+
+You DO NOT need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
 [Create Standalone Application from MATLAB](https://nl.mathworks.com/help/compiler/create-and-install-a-standalone-application-from-matlab-code.html). 
 
-**Better news**: double-click the .exe file
+**Better news**:
 
-AND IT'S DONE!
+Double-click the .exe file AND IT'S DONE!
 
 Please do go through the documentation though, before you actually use it. At the very least you should know what all those terms means, or how not to crash your computer by, say, running 1000 runs of 2 hr each.
 
@@ -62,9 +64,9 @@ _(Note 2: for installing in non-Windows systems, please refer to [Install Deploy
 
 This one might be the easiest of all three:
 
-**Step 1**: Download (and open) the Excel macro file;
+**Step 1**: Download and open the Excel macro file (you may also need to "trust" it);
 
-**Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** in ribbon).
+**Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** tab in ribbon. If it's not there then maybe you need to [Show the Developer Tab](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45#:~:text=The%20Developer%20tab%20isn't,select%20the%20Developer%20check%20box.) first).
 
 **Step 3**: Click Run...!
 
