@@ -1,0 +1,34 @@
+# Installation of the Excel add-in
+
+Theoretically, a user can install an add-in in their own computer using Windows Installer (see documentation in [Deploying a VSTO Solution Using Windows Installer](https://learn.microsoft.com/en-us/visualstudio/vsto/deploying-a-vsto-solution-by-using-windows-installer?view=vs-2022)). But that is NOT done here due to the time limit of this project.
+
+Instead, to test the Excel add-in in your own computer, you need to open the project, and build it, with an installation of Visual Studio (e.g. Visual Studio 2019) in your computer.
+
+Also, the following packages are required:
+
+* Xbim.Essentials, version 5.1.297
+* Xbim.Geometry, version 5.1.328
+
+You can refer to this [link](https://docs.xbim.net/) to install them from Package Manager within Visual Studio.
+
+_(Note: the packages mentioned above are not the latest ones... but they work. From experience, the latest ones do not always work.)_
+
+Before you run the programme, remember to change the directory to the correct local ones.
+
+
+# Installation of the MATLAB executable programme
+
+
+
+
+
+
+# Installation of the Excel macro
+
+This one might be the easiest of all three:
+
+**Step 1**: Download (and open) the Excel macro file;
+
+**Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** in ribbon).
+
+**Step 3**: Click Run...!
