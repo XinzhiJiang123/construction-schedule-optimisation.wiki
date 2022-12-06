@@ -4,7 +4,7 @@ Notes: the following instructions are written for Windows system.
 
 Theoretically, a user can install an add-in in their own computer using Windows Installer (see documentation in [Deploying a VSTO Solution Using Windows Installer](https://learn.microsoft.com/en-us/visualstudio/vsto/deploying-a-vsto-solution-by-using-windows-installer?view=vs-2022)). That is however NOT done here, due to the time limit of this project. But that also allows you to modify and make your own script.
 
-Instead, to test the Excel add-in in your own computer, you need to:
+**Currently**, to test the Excel add-in in your own computer, you need to:
 
 * have an installation of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (e.g. Visual Studio 2022, 2019, etc.) in your computer, and have all necessary packages installed;
 * create a Excel VSTO Add-in project of your own
