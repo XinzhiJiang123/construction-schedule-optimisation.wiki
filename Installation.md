@@ -14,9 +14,9 @@ That sounds like a lot of work, and it IS. Until I have time and figure out how 
 
 **BUT**, you don't need to go through all that. In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided. That leaves two options:
 
-1. Use the sample Excel sheet, and continue with the rest of the steps (in this case, jump to the next section "_Install the MATLAB executable programme_")
+1. **Use the sample Excel sheet, and continue with the rest of the steps** (in this case, jump to the next section "_Install the MATLAB executable programme_").
 
-2. Go through all the works below. Suggest to do it only if: (1) you really want to have a close look at the codes and to modify the codes, AND (2) you are confident that you have the skills to make it work, AND (3) you are confident that I have the skills to explain it clearly and that I have done so.
+2. **Go through all the works below**. Suggest to do it only if: (1) you really want to have a close look at the codes and to modify the codes, AND (2) you are confident that you have the skills to make it work, AND (3) you are confident that I have the skills to explain it clearly and that I have done so.
 
 > Well, if you are really ready:
 
