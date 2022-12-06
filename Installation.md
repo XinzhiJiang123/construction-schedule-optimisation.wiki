@@ -1,3 +1,5 @@
+Notes: the following instructions are written for Windows system.
+
 # Installation of the Excel add-in
 
 Theoretically, a user can install an add-in in their own computer using Windows Installer (see documentation in [Deploying a VSTO Solution Using Windows Installer](https://learn.microsoft.com/en-us/visualstudio/vsto/deploying-a-vsto-solution-by-using-windows-installer?view=vs-2022)). But that is NOT done here due to the time limit of this project.
@@ -18,7 +20,14 @@ Before you run the programme, remember to change the directory to the correct lo
 
 # Installation of the MATLAB executable programme
 
+Good news: you don't need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
+[Create Standalone Application from MATLAB](https://nl.mathworks.com/help/compiler/create-and-install-a-standalone-application-from-matlab-code.html). 
 
+Better news: double-click the .exe file, and you are all set!
+
+(Note 1: you may need to click "trust" the source in a window prompt. If you do, of course.)
+
+(Note 2: for non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html)).
 
 
 
