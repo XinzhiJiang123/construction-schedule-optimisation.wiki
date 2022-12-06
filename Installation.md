@@ -20,12 +20,12 @@ Before you run the programme, remember to change the directory to the correct lo
 
 # Installation of the MATLAB executable programme
 
-Good news: you don't need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
+**Good news**: you don't need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
 [Create Standalone Application from MATLAB](https://nl.mathworks.com/help/compiler/create-and-install-a-standalone-application-from-matlab-code.html). 
 
-Better news: double-click the .exe file, and you are all set!
+**Better news**: double-click the .exe file, and you are all set!
 
-_(Note 1: you may need to click "trust" the source in a window prompt. If you do, of course.)_
+_(Note 1: you may need to click "trust" the source in a window prompt. That is, if you do, of course.)_
 
 _(Note 2: for non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html))._
 
