@@ -2,9 +2,17 @@ Notes: the following instructions are written for Windows system.
 
 # Installation of the Excel add-in
 
-Theoretically, a user can install an add-in in their own computer using Windows Installer (see documentation in [Deploying a VSTO Solution Using Windows Installer](https://learn.microsoft.com/en-us/visualstudio/vsto/deploying-a-vsto-solution-by-using-windows-installer?view=vs-2022)). But that is NOT done here due to the time limit of this project.
+Theoretically, a user can install an add-in in their own computer using Windows Installer (see documentation in [Deploying a VSTO Solution Using Windows Installer](https://learn.microsoft.com/en-us/visualstudio/vsto/deploying-a-vsto-solution-by-using-windows-installer?view=vs-2022)). That is however NOT done here, due to the time limit of this project. But that also allows you to modify and make your own script.
 
-Instead, to test the Excel add-in in your own computer, you need to open the project, and build it, with an installation of Visual Studio (e.g. Visual Studio 2019) in your computer.
+Instead, to test the Excel add-in in your own computer, you need to:
+
+* have an installation of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (e.g. Visual Studio 2022, 2019, etc.) in your computer, and have all necessary packages installed;
+* create a Excel VSTO Add-in project of your own
+* copy and paste my codes into proper places inside your project
+
+You don't need to go through all that. In fact you are very welcome to not 
+
+### What you'll need
 
 Also, the following packages are required:
 
@@ -14,6 +22,15 @@ Also, the following packages are required:
 You can refer to this [link](https://docs.xbim.net/) to install them from Package Manager within Visual Studio.
 
 _(Note: the packages mentioned above are not the latest ones... but they work. From experience, the latest ones do not always work.)_
+
+### After the environment is ready
+
+For directory reason, you'll need to create a project of your own. VS offers nice and clear tutorials for creating your own Excel add-in.
+
+Then you can start copying-and-pasting the codes into your own project.
+
+
+
 
 Before you run the programme, remember to change the directory to the correct local ones.
 
