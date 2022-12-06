@@ -49,7 +49,7 @@ You DO NOT need to have a MATLAB account or subscription to use the MATLAB execu
 
 **Better news**:
 
-Double-click the .exe file AND IT'S DONE!
+**Double-click the .exe file AND IT'S DONE!**
 
 Please do go through the documentation though, before you actually use it. At the very least you should know what all those terms means, or how not to crash your computer by, say, running 1000 runs of 2 hr each.
 
