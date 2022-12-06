@@ -12,7 +12,7 @@ Theoretically, a user can install an add-in in their own computer using Windows 
 
 That sounds like a lot of work, and it IS. Until I have time and figure out how to deploy/publish the add-in, the way how this part of code is shared now is perhaps one of the most inefficient ways in the world.
 
-**BUT**, you don't need to go through all that. In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided. That leaves two options:
+**BUT, you don't need to go through all that.** In fact, if you just want to give this software tool a try, you are very welcome to skip this part of the tool (the Excel add-in), and explore the rest of the tool using the sample Excel sheet provided. That leaves two options:
 
 1. **Use the sample Excel sheet, and continue with the rest of the steps** (in this case, jump to the next section "_Install the MATLAB executable programme_").
 
@@ -66,9 +66,14 @@ This one might be the easiest of all three:
 
 **Step 1**: Download and open the Excel macro file (you may also need to "trust" it);
 
-**Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** tab in ribbon. If it's not there then maybe you need to [Show the Developer Tab](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45#:~:text=The%20Developer%20tab%20isn't,select%20the%20Developer%20check%20box.) first).
+**Step 2**: Open VB Editor from the Excel workbook you want the macro to work on (the Editor can be opened from **Developer** tab in ribbon. If it's your first time using VBA, maybe you need to [Show the Developer Tab](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45#:~:text=The%20Developer%20tab%20isn't,select%20the%20Developer%20check%20box.) first).
 
-**Step 3**: Click Run...!
+**Step 3**: Click Run and DONE.
+
+
+Have fun!
+
+***
 
 
 Of course, for any questions or issues met during the installation, please (don't) feel free to open an issue or email amy.jxz@gmail.com.
