@@ -18,6 +18,8 @@ That sounds like a lot of work, and it IS. Until I have time and figure out how 
 
 2. Go through all the works below. Suggest to do it only if: (1) you really want to have a close look at the codes and to modify the codes, AND (2) you are confident that you have the skills to make it work, AND (3) you are confident that I have the skills to explain it clearly and that I have done so.
 
+> Well, if you are really ready:
+
 > ### What you'll need
 
 > Visual Studio of course, and the following packages:
@@ -40,14 +42,18 @@ That sounds like a lot of work, and it IS. Until I have time and figure out how 
 
 # Install the MATLAB executable programme
 
-**Good news**: you don't need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
+**Good news**: you DO NOT need to have a MATLAB account or subscription to use the MATLAB executable programme (for details, see 
 [Create Standalone Application from MATLAB](https://nl.mathworks.com/help/compiler/create-and-install-a-standalone-application-from-matlab-code.html). 
 
-**Better news**: double-click the .exe file, and you are all set!
+**Better news**: double-click the .exe file
+
+AND IT'S DONE!
+
+Please do go through the documentation though, before you actually use it. At the very least you should know what all those terms means, or how not to crash your computer by, say, running 1000 runs of 2 hr each.
 
 _(Note 1: you may need to click "trust" the source in a window prompt. That is, if you do, of course.)_
 
-_(Note 2: for non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html))._
+_(Note 2: for installing in non-Windows systems, please refer to [Install Deployed Application](https://nl.mathworks.com/help/compiler/install-deployed-application.html))._
 
 
 
@@ -63,4 +69,4 @@ This one might be the easiest of all three:
 **Step 3**: Click Run...!
 
 
-For questions or issues met during the installation, please open an issue.
+Of course, for any questions or issues met during the installation, please (don't) feel free to open an issue or email amy.jxz@gmail.com.
