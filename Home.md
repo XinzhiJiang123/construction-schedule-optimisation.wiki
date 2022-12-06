@@ -1,7 +1,5 @@
 Welcome to the construction-schedule-optimisation wiki!
 
-
-# construction-schedule-optimisation
 construction schedule generation and optimisation
 
 
