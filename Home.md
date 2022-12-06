@@ -25,6 +25,7 @@ The software implementation in this study consists of the following three parts:
 ![UI-ExcelAddIn](https://user-images.githubusercontent.com/68220328/206000352-ff9906c5-abe0-4c72-a977-e63ddc1875aa.PNG)
 
 **Input: .ifc file (IFC4)**
+
 **Ouput: a list of building component in .xlsx**
 
 
@@ -33,11 +34,13 @@ The software implementation in this study consists of the following three parts:
 ![UI-tab1-2](https://user-images.githubusercontent.com/68220328/206001106-b33d3f6d-4613-4d8f-a9df-93c8c5c42e49.PNG)
 
 **Input: lists of building component in .xlsx, database (for cost and duration data) in .xlsx, user preferences input via UI**
+
 **Ouput: overview of optimisation result, (near-)optimal schedule in .xlsx**
 
 # Part 3: Excel macro
 
 **Input: (near-)optimal schedule in .xlsx**
+
 **Ouput: the same schedule in .mpp**
 
 
