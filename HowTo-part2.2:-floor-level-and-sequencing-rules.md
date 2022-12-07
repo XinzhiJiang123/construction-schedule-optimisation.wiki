@@ -78,9 +78,9 @@ You can set general sequencing rules by selecting component classes in desirable
 
 _Example: the rules in the screenshot above tell the tool:_
 
-*_Within the same floor level and zone, the sequence should be: column -> beam -> slab -> wall;_
-*_Within the same vertical zone, all columns, beams, and slabs in floor $n$ should be finished, before components in floor $(n+1)$ can start;_
-*_Within the same vertical zone, walls in floor $n$ do not need to be finished, before components in floor $(n+1)$ can start._
+* _Within the same floor level and zone, the sequence should be: column -> beam -> slab -> wall;_
+* _Within the same vertical zone, all columns, beams, and slabs in floor $n$ should be finished, before components in floor $(n+1)$ can start;_
+* _Within the same vertical zone, walls in floor $n$ do not need to be finished, before components in floor $(n+1)$ can start._
 
 
 ### Special case 
