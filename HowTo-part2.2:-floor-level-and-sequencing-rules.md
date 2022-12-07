@@ -1,14 +1,20 @@
-Part 2 of the software tool allows some room for customising sequencing rules, such as:
+After **HowTo part 2.1**, we have already imported the component files into the MATLAB programme, and prepared the data for further steps. Now we can start working with them.
 
-* Adjusting the sequence of structural component (clusters) by class, by ranking the classes per desirable sequence.
-* Tightening or loosening the criteria for special spatial relations (SSR) and component size relations (CSR).
+So, what do we need, to produce a schedule for those components?
 
-(For explanation on the terms used here, or the principle behind the sequencing rules, please refer to **the thesis report**.)
+**---> Their precedence**! That is, which **components**, or **component groups** (after we group some of them together), should be built first, and which ones should come after.
 
-How to customise the sequencing rules will be explained here.
+Of course we don't want to find all precedence relations manually by ourselves. To let the programme to find them for us, we can use **rules**: we tell the programme which components should come before which, if a specific scenario occurs. Here we call them **sequencing rules**. In this project, they are based on 
+* **component class**
+* **floor level**
+* **zone\* number**
+* **and sometimes, some special spatial and size relations.**
+
+In this page, how to set the sequencing rules via the UI will be explained.
 
 But before that, we need to look at how the floor level is identified for each components, as that will directly affect the sequence.
 
+> A new term -- what is a "zone number", or **zone**? Well, they are working spaces a building is divided into during construction, to facilitate parallel working and reduce idleness of resources and space. They can largely reduce the project total duration without huge cost implications. Please, refer to the thesis report for the concept.
 
 # Identification of floor level
 
@@ -54,11 +60,11 @@ Some components are exceptions to the general rules, e.g. a very tall wall may e
 
 Two special cases can be specified, by choosing the component class (the available classes are automatically updated in the dropdown list) and the ranges of the elevations of the lower and upper ends.
 
-_Example: in Case study 1, some walls have the lower and upper ends at the elevation of -80 and 11800 mm. We would like to make it floor 0. Thus we ask the tool to put "wall" components which have lower ends between [-1000, 1000] and upper ends between [10000, $\infty$) into floor level "0"._
+_Example: in Case study 1, some walls have the lower and upper ends at the elevation of -80 and 11800 mm. We would like to make it floor 0. Thus we ask the tool to put "wall" components which have lower ends between [-1000, 1000] and upper ends between [10000, inf) into floor level "0"._
 
 
 
-# How to customise sequencing rules
+# How to set sequencing rules - structural
 
 Similar to the floor level identification, no one single set of rules is enough to properly sequence everything. Two sets of sequencing rules can be specified: one for components within one floor level, and one for special case on the whole building.
 
@@ -81,8 +87,16 @@ _Example: the rules in the screenshot above tell the tool:_
 
 _(In the lower half of the screenshoot)_
 
-One special case can be set. 
+One special case can be set. It looks pretty similar to the syntax used when we specify special cases for floor level identification, so (hopefully) that should be self-explanatory.
 
 
 
+# How to set sequencing rules - MEP
 
+Unlike the sequencing rules for the structural system, the rules for MEP systems are much simpler to be set in the UI -- only a few numbers (though they are much more complicated to be implemented behind the interface -- see the thesis report).
+
+There are only several numbers you need to set in the UI below. These numbers helps the programme to judge under what circumstances two components are so close to each other, or have so much differences in size, that we need to / prefer to establish a precedence relation between them to maintain constructability. These circumstances can be "loosened" or "tightened", of course; that is done by changing the numbers in the UI.
+
+![seq-mepSSRCSR](https://user-images.githubusercontent.com/68220328/206270487-74056cfc-499f-4743-b570-16671f4abe19.PNG)
+
+> Again, for explanation on special spatial relations (SSR), component size relations (CSR), or the principle behind the sequencing rules, surely you already know where to go -- **the thesis report**.
