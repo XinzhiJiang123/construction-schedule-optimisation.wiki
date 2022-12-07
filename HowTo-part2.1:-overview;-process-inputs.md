@@ -11,7 +11,7 @@ An overview of what the MATLAB programme does:
 
 By now, we should have got **component info** in spreadsheets in probably two .xlsx files (one for structural, one for MEP) from part 1 (the Excel add-in). In this **HowTo part2-1**, we'll look at how to import that component info into the programme, and how to prepare them for the optimisation problem.
 
-# Import component files
+# Import and process component files
 
 Under the tab **Input files** / **Structural compo**, paste the correct directory to your component file (as below), and click **Read file**. The speadsheet should be shown as a table. 
 
