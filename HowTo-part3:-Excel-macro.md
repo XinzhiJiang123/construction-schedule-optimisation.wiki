@@ -1,3 +1,13 @@
+So far we've got a (near-)optimal schedule written in .xlsx, from the last click in the MATLAB programme.
+
+A schedule in .xlsx is not so useful -- many 4D BIM applications don't accept .xlsx as input format (or perhaps they need a bit more work with the file). Some other file formats are more inter-operable, if they are exported from applications designated for the purpose of project management/planning. XML file from Mircosoft Project or Primavera, for example.
+
+This work chooses Mircosoft Project. Here, part 3 of the software tool -- an Excel macro workbook -- is going to look at the schedule .xlsx, create a new Microsoft Project file for you, create the extra columns needed there, and write all the information into the file accordingly.
+
+**Everything at one click of button.**
+
+Now, as this is the final step, let's see what's to happen after this point. You are encouraged to add the scheduling information as an extra layer in your BIM model, to aid visualisation, communication and decision-making. At the very least you have a visualisation of construction sequence. To do that, you need a platform/application, where you can import your BIM model, import your schedule, and couple these two by some rules, e.g. a match in component ID like GUID or the uniquely written ones from part 1 of the tool. Component IDs are of course already included in the output schedule of part 3, in custom fields.
+
 # Overview
 
 **Input**
@@ -36,6 +46,10 @@ Open the .xlsx file containing the schedule you want to write into .mpp file.
 
 **Step 4:**
 
-Click **Run sub/user form** in VB Editor to run the macro (circled in red on the _right_ of the screenshot).
+Click **Run sub/user form** in VB Editor to run the macro (circled in red on the _right_ of the screenshot). Now sit back and watch it dance.
 
 It should automatically open MS Project and write the schedule into the Project file. The columns in .mpp file to be written includes and are not limited to: **task name, duration, start, finish, custom fields.**
+
+(a hidden) **Step 5:**
+
+Save the file, of course!
