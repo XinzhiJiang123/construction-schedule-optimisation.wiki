@@ -1,1 +1,0 @@
-Of course, for any questions or issues met during the installation, please (don't) feel free to open an issue or email [amy.jxz@gmail.com](mailto:amy.jxz@gmail.com).
