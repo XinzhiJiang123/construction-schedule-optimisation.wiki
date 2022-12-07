@@ -51,6 +51,8 @@ Check and update the directory of your .ifc file.
 
 Click **Build**. That opens an instance of Excel. You can find all buttons in a new ribbon. Then you can click whichever button you want.
 
+## Notes
+
 **Note 1:**
 
 The script extract information on components that fall into the following classes:
