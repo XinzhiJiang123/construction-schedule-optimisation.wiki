@@ -1,6 +1,7 @@
-This series of pages under "**HowTo**" walks you through how to use the tool, using a real-life project: we'll start with two IFC files of the project and a sample database, and, at the end of this series, we'll have an optimised schedule in Microsoft Excel, or Project (which is ready to be coupled with the 3D model).
+This series of pages under "**HowTo**" walks you through how to use the tool, using a real-life project case: we'll start with **two IFC files of the case and a sample database**, and, at the end of this series, we'll have **an optimised schedule in Microsoft Excel, or Project** (which is ready to be coupled with the 3D model).
 
-The real-life project is [HoutWerk](https://www.woodybuildingconcepts.nl/projecten/nieuwbouw-houtwerk-utrecht/), a multi-storey building in Utrecht, the Netherlands. Hearty thanks to [Hercuton](https://www.hercuton.com/) (part of [Janssen de Jong Groep](https://www.jajo.com/)) for providing the files and support!
+The real-life case is [HoutWerk](https://www.woodybuildingconcepts.nl/projecten/nieuwbouw-houtwerk-utrecht/), a multi-storey building in Utrecht, the Netherlands. Hearty thanks to [Hercuton](https://www.hercuton.com/) (part of [Janssen de Jong Groep](https://www.jajo.com/)) for providing the files and support!
+![12336](https://user-images.githubusercontent.com/68220328/207076366-f8c6163d-95fd-4b63-b785-45d81f119291.PNG)
 
 This page gives a high-level overview of the in- and outputs of each part of the tool, and the outline of the "**HowTo**" series.
 
