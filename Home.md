@@ -1,25 +1,42 @@
 Welcome to the construction-schedule-optimisation wiki!
 
-This page gives a brief overview of the functionalities of the software tool. 
+This page gives an overview of:
+- What's covered in this wiki
+- What does each part of the tool do
 
+***
+# What's covered in this wiki
+
+**1. Installation**
+
+How to install/run the tool from your own computer.
+
+**2. HowTo's**
+
+A series of instruction on how to use the tool, with a real-life project step-by-step
+ - HowTo part 1: Excel add-in
+ - HowTo part 2: MATLAB executable programme
+ - HowTo part 3: Excel macro
+
+
+***
+# What does each part of the tool do
+
+## Overview of the workflow
 ![Overview](https://user-images.githubusercontent.com/68220328/207480310-46e2e739-784e-4f76-9a67-67ca8b873855.PNG)
-
-# Overview
 
 The software implementation in this study consists of the following three parts:
 
+**1. An Excel add-in**, to read component information from BIM (.ifc) file into Excel spreadsheet
 
-- **An Excel add-in**, to read component information from BIM (.ifc) file into Excel spreadsheet
-
-- **A MATLAB standalone executable programme**, to:
-    
+**2. A MATLAB standalone executable programme**, to: 
 * Map the components with their activity, duration, cost and resource data in the database;
 * Formulate, solve and display the result of the MOO problem, after taking user inputs;
 * Write the schedule into Excel.
 
-- **An Excel macro** , to write the schedule from Excel spreadsheet into Project (.mpp) file.
+**3. An Excel macro** , to write the schedule from Excel spreadsheet into Project (.mpp) file.
 
-# Part 1: Excel add-in
+## Part 1: Excel add-in
 
 ![UI-ExcelAddIn](https://user-images.githubusercontent.com/68220328/206000352-ff9906c5-abe0-4c72-a977-e63ddc1875aa.PNG)
 
