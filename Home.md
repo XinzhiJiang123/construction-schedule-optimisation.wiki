@@ -1,9 +1,8 @@
 Welcome to the construction-schedule-optimisation wiki!
 
-construction schedule generation and optimisation
-
-
 This page gives a brief overview of the functionalities of the software tool. 
+
+![Overview](https://user-images.githubusercontent.com/68220328/207480310-46e2e739-784e-4f76-9a67-67ca8b873855.PNG)
 
 # Overview
 
