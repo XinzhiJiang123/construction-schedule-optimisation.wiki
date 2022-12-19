@@ -45,7 +45,9 @@ A new .ifc file, with a 5-digit component index added to each component as custo
 
 **Step 1**
 
-Check and update the directory of your .ifc file.
+Check and update, if necessary:
+1. the directory of your .ifc file
+2. component classes you wish to extract
 
 **Step 2**
 
