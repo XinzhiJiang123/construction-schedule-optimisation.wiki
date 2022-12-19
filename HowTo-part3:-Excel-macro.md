@@ -44,14 +44,19 @@ Click **Visual Basic** in the **Developer** tab to open VB Editor (circled in re
 
 **Step 3:**
 
-Open the .xlsx file containing the schedule you want to write into .mpp file.
+Change the date in the script to the correct project starting date (screenshot below).
+![excel macro change date](https://user-images.githubusercontent.com/68220328/208499988-31730056-7fb2-4859-9998-ffa92e7bd81f.PNG)
 
 **Step 4:**
+
+Open the .xlsx file containing the schedule you want to write into .mpp file.
+
+**Step 5:**
 
 Click **Run sub/user form** in VB Editor to run the macro (circled in red on the _right_ of the screenshot). Now sit back and watch it dance.
 
 It should automatically open MS Project and write the schedule into the Project file. The columns in .mpp file to be written includes and are not limited to: **task name, duration, start, finish, custom fields.**
 
-(a hidden) **Step 5:**
+(a hidden) **Step 6:**
 
-Save the file, of course!
+Save the file (of course).
