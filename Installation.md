@@ -19,9 +19,9 @@ Theoretically, a user can install an add-in in their own computer using Windows 
 
 That sounds like a lot of work, and it IS. Until I have time and figure out how to deploy/publish the add-in, the way how this part of code is shared now is in .txt and that is perhaps one of the most inefficient ways in the world.
 
-**BUT, you don't need to go through all that. In fact, if you don't need to probe into the technical details, you are very welcome to skip this part 1 and explore the rest of the tool using the sample Excel sheets provided -- they are sample output files of part 1. That leaves two options:**
+**BUT, you don't need to go through all that. In fact, if you don't need to probe into the technical details, you are very welcome to skip this part 1 and explore the rest of the tool using two sample Excel files provided -- they are sample output files of part 1. That leaves two options:**
 
-1. **Use the sample Excel sheet, and continue with the rest of the steps** (in this case, jump to the next section "_Install the MATLAB executable programme_").
+1. **Use the sample Excel files, and continue with the rest of the steps** (in this case, jump to the next section "_Install the MATLAB executable programme_").
 
 2. **Go through all the works below**. Suggest to do it only if: (1) you really want to have a close look at the codes and to modify the codes, and (2) you are confident that you have the skills to make it work, and (3) you are confident that I have the skills to explain it clearly and that I have done so.
 
@@ -40,7 +40,7 @@ That sounds like a lot of work, and it IS. Until I have time and figure out how 
 
 > **After the environment is ready**
 
-> My project may not work in your computer if you open it directly. You'll need to create a project of your own. If it is your first time working with VSTO, Microsoft offers pretty easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), and maybe the recommended content at the end of that page.
+> You'll need to create a project of your own. If it is your first time working with VSTO, Microsoft offers pretty easy-to-follow tutorials for creating your own Excel add-in, such as [Walkthrough: Create your first VSTO Add-in for Excel](https://learn.microsoft.com/en-us/visualstudio/vsto/walkthrough-creating-your-first-vsto-add-in-for-excel?view=vs-2022&tabs=csharp), and maybe the recommended content at the end of that page.
 
 > Then you can start copying-and-pasting the codes into your own project, part by part:
 > e.g. say you want to have a button that writes structural component info into a spreadsheet. Create a button in [Designer].cs file, find in your script where the function handling the button-clicking action is, and copy the part of the code provided in the .txt inside that function. Remember to change some names and directories.
@@ -56,6 +56,8 @@ You DO NOT need to have a MATLAB account or subscription to use the MATLAB execu
 **Better news**:
 
 **Double-click the .exe file, AND IT'S DONE!**
+
+![matlab installer page](https://user-images.githubusercontent.com/68220328/208392878-c57a4e8b-cb2c-40cd-9ee1-5f6958067017.PNG)
 
 Please DO go through the documentation though, before you actually use it. At the very least you should know what all those terms means, or how not to immobilise your system by, say, running 1000 runs of 2 hr each.
 
